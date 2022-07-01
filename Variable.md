@@ -1,1 +1,1 @@
-A variable provides us with named storage that our programs can manipulate.
+Sebuah variabel memberi kita penyimpanan bernama yang dapat dimanipulasi oleh program kita.
